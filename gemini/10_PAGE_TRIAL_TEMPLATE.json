@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "ihya-2027-translation",
+  "trial_id": "IHYA-GEMINI-4-NEON-10P-20261218",
+  "lane": "GEMINI_4_NEON",
+  "created_date_utc": "2026-12-18",
+  "model": {
+    "provider": "google-gemini-platform",
+    "model_id": "gemini-4-neon",
+    "api_access": "UNVERIFIED",
+    "thinking_level": "HIGH"
+  },
+  "source_system": "Google Drive",
+  "source_status": "NOT_CONNECTED",
+  "model_access_status": "UNVERIFIED",
+  "is_template": true,
+  "page_tasks": [
+    {
+      "task_id": "IHYA-G4N-PILOT-001",
+      "slot": 1,
+      "source_binding": {
+        "drive_file_id": null,
+        "page_number": null,
+        "image_file_id": null,
+        "image_sha256": null
+      },
+      "status": "BLOCKED_SOURCE",
+      "stage": "WAITING_FOR_SOURCE",
+      "attempts": 0,
+      "max_attempts": 2,
+      "idempotency_key": "UNBOUND-P001",
+      "outputs": {
+        "raw_ocr_drive_file_id": null,
+        "diplomatic_arabic_drive_file_id": null,
+        "normalized_arabic_drive_file_id": null,
+        "turkish_translation_drive_file_id": null,
+        "term_proposals_drive_file_id": null,
+        "ocr_error_report_drive_file_id": null,
+        "page_qc_report_drive_file_id": null
+      },
+      "notes": "ŞABLON YUVASI: Gerçek kaynak dosyası veya sayfa numarası atanmadı. Kaynak doğrulanmadan işlenemez."
+    },
+    {
+      "task_id": "IHYA-G4N-PILOT-002",
+      "slot": 2,
+      "source_binding": {
+        "drive_file_id": null,
+        "page_number": null,
+        "image_file_id": null,
+        "image_sha256": null
+      },
+      "status": "BLOCKED_SOURCE",
+      "stage": "WAITING_FOR_SOURCE",
+      "attempts": 0,
+      "max_attempts": 2,
+      "idempotency_key": "UNBOUND-P002",
+      "outputs": {
+        "raw_ocr_drive_file_id": null,
+        "diplomatic_arabic_drive_file_id": null,
+        "normalized_arabic_drive_file_id": null,
+        "turkish_translation_drive_file_id": null,
+        "term_proposals_drive_file_id": null,
+        "ocr_error_report_drive_file_id": null,
+        "page_qc_report_drive_file_id": null
+      },
+      "notes": "ŞABLON YUVASI: Gerçek kaynak dosyası veya sayfa numarası atanmadı. Kaynak doğrulanmadan işlenemez."
+    },
+    {
+      "task_id": "IHYA-G4N-PILOT-003",
+      "slot": 3,
+      "source_binding": {
+        "drive_file_id": null,
+        "page_number": null,
+        "image_file_id": null,
+        "image_sha256": null
+      },
+      "status": "BLOCKED_SOURCE",
+      "stage": "WAITING_FOR_SOURCE",
+      "attempts": 0,
+      "max_attempts": 2,
+      "idempotency_key": "UNBOUND-P003",
+      "outputs": {
+        "raw_ocr_drive_file_id": null,
+        "diplomatic_arabic_drive_file_id": null,
+        "normalized_arabic_drive_file_id": null,
+        "turkish_translation_drive_file_id": null,
+        "term_proposals_drive_file_id": null,
+        "ocr_error_report_drive_file_id": null,
+        "page_qc_report_drive_file_id": null
+      },
+      "notes": "ŞABLON YUVASI: Gerçek kaynak dosyası veya sayfa numarası atanmadı. Kaynak doğrulanmadan işlenemez."
+    },
+    {
+      "task_id": "IHYA-G4N-PILOT-004",
+      "slot": 4,
+      "source_binding": {
+        "drive_file_id": null,
+        "page_number": null,
+        "image_file_id": null,
+        "image_sha256": null
+      },
+      "status": "BLOCKED_SOURCE",
+      "stage": "WAITING_FOR_SOURCE",
+      "attempts": 0,
+      "max_attempts": 2,
+      "idempotency_key": "UNBOUND-P004",
+      "outputs": {
+        "raw_ocr_drive_file_id": null,
+        "diplomatic_arabic_drive_file_id": null,
+        "normalized_arabic_drive_file_id": null,
+        "turkish_translation_drive_file_id": null,
+        "term_proposals_drive_file_id": null,
+        "ocr_error_report_drive_file_id": null,
+        "page_qc_report_drive_file_id": null
+      },
+      "notes": "ŞABLON YUVASI: Gerçek kaynak dosyası veya sayfa numarası atanmadı. Kaynak doğrulanmadan işlenemez."
+    },
+    {
+      "task_id": "IHYA-G4N-PILOT-005",
+      "slot": 5,
+      "source_binding": {
+        "drive_file_id": null,
+        "page_number": null,
+        "image_file_id": null,
+        "image_sha256": null
+      },
+      "status": "BLOCKED_SOURCE",
+      "stage": "WAITING_FOR_SOURCE",
+      "attempts": 0,
+      "max_attempts": 2,
+      "idempotency_key": "UNBOUND-P005",
+      "outputs": {
+        "raw_ocr_drive_file_id": null,
+        "diplomatic_arabic_drive_file_id": null,
+        "normalized_arabic_drive_file_id": null,
+        "turkish_translation_drive_file_id": null,
+        "term_proposals_drive_file_id": null,
+        "ocr_error_report_drive_file_id": null,
+        "page_qc_report_drive_file_id": null
+      },
+      "notes": "ŞABLON YUVASI: Gerçek kaynak dosyası veya sayfa numarası atanmadı. Kaynak doğrulanmadan işlenemez."
+    },
+    {
+      "task_id": "IHYA-G4N-PILOT-006",
+      "slot": 6,
+      "source_binding": {
+        "drive_file_id": null,
+        "page_number": null,
+        "image_file_id": null,
+        "image_sha256": null
+      },
+      "status": "BLOCKED_SOURCE",
+      "stage": "WAITING_FOR_SOURCE",
+      "attempts": 0,
+      "max_attempts": 2,
+      "idempotency_key": "UNBOUND-P006",
+      "outputs": {
+        "raw_ocr_drive_file_id": null,
+        "diplomatic_arabic_drive_file_id": null,
+        "normalized_arabic_drive_file_id": null,
+        "turkish_translation_drive_file_id": null,
+        "term_proposals_drive_file_id": null,
+        "ocr_error_report_drive_file_id": null,
+        "page_qc_report_drive_file_id": null
+      },
+      "notes": "ŞABLON YUVASI: Gerçek kaynak dosyası veya sayfa numarası atanmadı. Kaynak doğrulanmadan işlenemez."
+    },
+    {
+      "task_id": "IHYA-G4N-PILOT-007",
+      "slot": 7,
+      "source_binding": {
+        "drive_file_id": null,
+        "page_number": null,
+        "image_file_id": null,
+        "image_sha256": null
+      },
+      "status": "BLOCKED_SOURCE",
+      "stage": "WAITING_FOR_SOURCE",
+      "attempts": 0,
+      "max_attempts": 2,
+      "idempotency_key": "UNBOUND-P007",
+      "outputs": {
+        "raw_ocr_drive_file_id": null,
+        "diplomatic_arabic_drive_file_id": null,
+        "normalized_arabic_drive_file_id": null,
+        "turkish_translation_drive_file_id": null,
+        "term_proposals_drive_file_id": null,
+        "ocr_error_report_drive_file_id": null,
+        "page_qc_report_drive_file_id": null
+      },
+      "notes": "ŞABLON YUVASI: Gerçek kaynak dosyası veya sayfa numarası atanmadı. Kaynak doğrulanmadan işlenemez."
+    },
+    {
+      "task_id": "IHYA-G4N-PILOT-008",
+      "slot": 8,
+      "source_binding": {
+        "drive_file_id": null,
+        "page_number": null,
+        "image_file_id": null,
+        "image_sha256": null
+      },
+      "status": "BLOCKED_SOURCE",
+      "stage": "WAITING_FOR_SOURCE",
+      "attempts": 0,
+      "max_attempts": 2,
+      "idempotency_key": "UNBOUND-P008",
+      "outputs": {
+        "raw_ocr_drive_file_id": null,
+        "diplomatic_arabic_drive_file_id": null,
+        "normalized_arabic_drive_file_id": null,
+        "turkish_translation_drive_file_id": null,
+        "term_proposals_drive_file_id": null,
+        "ocr_error_report_drive_file_id": null,
+        "page_qc_report_drive_file_id": null
+      },
+      "notes": "ŞABLON YUVASI: Gerçek kaynak dosyası veya sayfa numarası atanmadı. Kaynak doğrulanmadan işlenemez."
+    },
+    {
+      "task_id": "IHYA-G4N-PILOT-009",
+      "slot": 9,
+      "source_binding": {
+        "drive_file_id": null,
+        "page_number": null,
+        "image_file_id": null,
+        "image_sha256": null
+      },
+      "status": "BLOCKED_SOURCE",
+      "stage": "WAITING_FOR_SOURCE",
+      "attempts": 0,
+      "max_attempts": 2,
+      "idempotency_key": "UNBOUND-P009",
+      "outputs": {
+        "raw_ocr_drive_file_id": null,
+        "diplomatic_arabic_drive_file_id": null,
+        "normalized_arabic_drive_file_id": null,
+        "turkish_translation_drive_file_id": null,
+        "term_proposals_drive_file_id": null,
+        "ocr_error_report_drive_file_id": null,
+        "page_qc_report_drive_file_id": null
+      },
+      "notes": "ŞABLON YUVASI: Gerçek kaynak dosyası veya sayfa numarası atanmadı. Kaynak doğrulanmadan işlenemez."
+    },
+    {
+      "task_id": "IHYA-G4N-PILOT-010",
+      "slot": 10,
+      "source_binding": {
+        "drive_file_id": null,
+        "page_number": null,
+        "image_file_id": null,
+        "image_sha256": null
+      },
+      "status": "BLOCKED_SOURCE",
+      "stage": "WAITING_FOR_SOURCE",
+      "attempts": 0,
+      "max_attempts": 2,
+      "idempotency_key": "UNBOUND-P010",
+      "outputs": {
+        "raw_ocr_drive_file_id": null,
+        "diplomatic_arabic_drive_file_id": null,
+        "normalized_arabic_drive_file_id": null,
+        "turkish_translation_drive_file_id": null,
+        "term_proposals_drive_file_id": null,
+        "ocr_error_report_drive_file_id": null,
+        "page_qc_report_drive_file_id": null
+      },
+      "notes": "ŞABLON YUVASI: Gerçek kaynak dosyası veya sayfa numarası atanmadı. Kaynak doğrulanmadan işlenemez."
+    }
+  ]
+}

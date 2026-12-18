@@ -10,5 +10,11 @@
 !/schemas/
 !/schemas/project_state.schema.json
 !/schemas/translation_queue.schema.json
+!/schemas/gemini_trial_manifest.schema.json
+!/schemas/gemini_page_output.schema.json
 !/automation/
 !/automation/validate_project_control.py
+!/automation/validate_gemini_trial.py
+!/automation/test_validate_gemini_trial.py
+!/gemini/
+!/gemini/**
