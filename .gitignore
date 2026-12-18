@@ -1,0 +1,14 @@
+# Yalnızca kontrol dosyalarını izle; kaynaklar, çeviriler ve sırlar hariç.
+*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/ARENA_AGENT_INSTRUCTIONS.md
+!/instructions/
+!/instructions/MASTER_PROMPT.md
+!/instructions/DRIVE_GITHUB_PROTOCOL.md
+!/schemas/
+!/schemas/project_state.schema.json
+!/schemas/translation_queue.schema.json
+!/automation/
+!/automation/validate_project_control.py
