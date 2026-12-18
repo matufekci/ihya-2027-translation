@@ -19,7 +19,7 @@ Python 3 ile, depoda veya dışındaki kopyada:
 
 ```sh
 python3 automation/validate_gemini_trial.py gemini/10_PAGE_TRIAL_TEMPLATE.json
-python3 -m unittest automation/test_validate_gemini_trial.py
+python3 automation/test_validate_gemini_trial.py
 ```
 
 Doğrulayıcı yalnızca kontrol metadata'sını denetler; Drive'a bağlanmaz, Gemini API çağrısı yapmaz, OCR/çeviri üretmez.
