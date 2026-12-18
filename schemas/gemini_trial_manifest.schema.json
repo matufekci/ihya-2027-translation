@@ -1,0 +1,260 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gemini 4 Neon 10-page trial manifest template",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_id",
+    "trial_id",
+    "lane",
+    "created_date_utc",
+    "model",
+    "source_system",
+    "source_status",
+    "model_access_status",
+    "is_template",
+    "page_tasks"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "project_id": {
+      "const": "ihya-2027-translation"
+    },
+    "trial_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lane": {
+      "const": "GEMINI_4_NEON"
+    },
+    "created_date_utc": {
+      "type": "string",
+      "format": "date"
+    },
+    "model": {
+      "type": "object",
+      "required": [
+        "provider",
+        "model_id",
+        "api_access",
+        "thinking_level"
+      ],
+      "properties": {
+        "provider": {
+          "const": "google-gemini-platform"
+        },
+        "model_id": {
+          "const": "gemini-4-neon"
+        },
+        "api_access": {
+          "enum": [
+            "UNVERIFIED",
+            "AVAILABLE",
+            "BLOCKED"
+          ]
+        },
+        "thinking_level": {
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH",
+            "XHIGH"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "source_system": {
+      "const": "Google Drive"
+    },
+    "source_status": {
+      "enum": [
+        "NOT_CONNECTED",
+        "DISCOVERED",
+        "VERIFIED"
+      ]
+    },
+    "model_access_status": {
+      "enum": [
+        "UNVERIFIED",
+        "AVAILABLE",
+        "BLOCKED"
+      ]
+    },
+    "is_template": {
+      "const": true
+    },
+    "page_tasks": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": [
+          "task_id",
+          "slot",
+          "source_binding",
+          "status",
+          "stage",
+          "attempts",
+          "max_attempts",
+          "idempotency_key",
+          "outputs",
+          "notes"
+        ],
+        "properties": {
+          "task_id": {
+            "type": "string",
+            "pattern": "^IHYA-G4N-PILOT-[0-9]{3}$"
+          },
+          "slot": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "source_binding": {
+            "type": "object",
+            "required": [
+              "drive_file_id",
+              "page_number",
+              "image_file_id",
+              "image_sha256"
+            ],
+            "properties": {
+              "drive_file_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "page_number": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1
+              },
+              "image_file_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "image_sha256": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[a-fA-F0-9]{64}$"
+              }
+            },
+            "additionalProperties": false
+          },
+          "status": {
+            "enum": [
+              "BLOCKED_SOURCE",
+              "PENDING",
+              "IN_PROGRESS",
+              "NEEDS_HUMAN_REVIEW",
+              "VERIFIED",
+              "DONE",
+              "FAILED_RETRYABLE",
+              "FAILED_FINAL"
+            ]
+          },
+          "stage": {
+            "enum": [
+              "WAITING_FOR_SOURCE",
+              "WAITING_FOR_ACCESS",
+              "IMAGE_QC",
+              "OCR",
+              "TRANSCRIPTION_REVIEW",
+              "TRANSLATION",
+              "TERM_REVIEW",
+              "PAGE_QC",
+              "DRIVE_WRITE_VERIFICATION",
+              "COMPLETE"
+            ]
+          },
+          "attempts": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "max_attempts": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "idempotency_key": {
+            "type": "string",
+            "minLength": 1
+          },
+          "outputs": {
+            "type": "object",
+            "required": [
+              "raw_ocr_drive_file_id",
+              "diplomatic_arabic_drive_file_id",
+              "normalized_arabic_drive_file_id",
+              "turkish_translation_drive_file_id",
+              "term_proposals_drive_file_id",
+              "ocr_error_report_drive_file_id",
+              "page_qc_report_drive_file_id"
+            ],
+            "properties": {
+              "raw_ocr_drive_file_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "diplomatic_arabic_drive_file_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "normalized_arabic_drive_file_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "turkish_translation_drive_file_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "term_proposals_drive_file_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "ocr_error_report_drive_file_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "page_qc_report_drive_file_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

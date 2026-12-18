@@ -1,0 +1,287 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gemini per-page OCR and translation result",
+  "type": "object",
+  "required": [
+    "task_id",
+    "image_quality",
+    "raw_ocr_text",
+    "diplomatic_arabic_text",
+    "normalized_arabic_text",
+    "turkish_translation",
+    "footnotes",
+    "marginalia",
+    "tables_and_figures",
+    "terminology_candidates",
+    "uncertain_spans",
+    "quality_control"
+  ],
+  "properties": {
+    "task_id": {
+      "type": "string"
+    },
+    "image_quality": {
+      "type": "object",
+      "required": [
+        "rating",
+        "issues",
+        "page_fully_visible"
+      ],
+      "properties": {
+        "rating": {
+          "enum": [
+            "CLEAR",
+            "ACCEPTABLE",
+            "POOR",
+            "UNREADABLE"
+          ]
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "page_fully_visible": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "raw_ocr_text": {
+      "type": "string"
+    },
+    "diplomatic_arabic_text": {
+      "type": "string"
+    },
+    "normalized_arabic_text": {
+      "type": "string"
+    },
+    "turkish_translation": {
+      "type": "string"
+    },
+    "footnotes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "marker",
+          "source_text",
+          "turkish_translation",
+          "location"
+        ],
+        "properties": {
+          "marker": {
+            "type": "string"
+          },
+          "source_text": {
+            "type": "string"
+          },
+          "turkish_translation": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "marginalia": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "location",
+          "source_text",
+          "turkish_translation",
+          "confidence"
+        ],
+        "properties": {
+          "location": {
+            "type": "string"
+          },
+          "source_text": {
+            "type": "string"
+          },
+          "turkish_translation": {
+            "type": "string"
+          },
+          "confidence": {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "tables_and_figures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "source_content",
+          "turkish_content",
+          "location"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "TABLE",
+              "FIGURE",
+              "DIAGRAM",
+              "OTHER"
+            ]
+          },
+          "source_content": {
+            "type": "string"
+          },
+          "turkish_content": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "terminology_candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "arabic_term",
+          "transliteration",
+          "turkish_equivalent",
+          "context",
+          "confidence"
+        ],
+        "properties": {
+          "arabic_term": {
+            "type": "string"
+          },
+          "transliteration": {
+            "type": "string"
+          },
+          "turkish_equivalent": {
+            "type": "string"
+          },
+          "context": {
+            "type": "string"
+          },
+          "confidence": {
+            "enum": [
+              "HIGH",
+              "MEDIUM",
+              "LOW"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "uncertain_spans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "location",
+          "visible_fragment",
+          "proposed_reading",
+          "reason",
+          "confidence"
+        ],
+        "properties": {
+          "location": {
+            "type": "string"
+          },
+          "visible_fragment": {
+            "type": "string"
+          },
+          "proposed_reading": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "confidence": {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "quality_control": {
+      "type": "object",
+      "required": [
+        "omission_check",
+        "repetition_check",
+        "meaning_drift_check",
+        "source_addition_check",
+        "needs_human_review",
+        "blocking_issues",
+        "warnings"
+      ],
+      "properties": {
+        "omission_check": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "UNCERTAIN"
+          ]
+        },
+        "repetition_check": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "UNCERTAIN"
+          ]
+        },
+        "meaning_drift_check": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "UNCERTAIN"
+          ]
+        },
+        "source_addition_check": {
+          "enum": [
+            "PASS",
+            "FAIL"
+          ]
+        },
+        "needs_human_review": {
+          "type": "boolean"
+        },
+        "blocking_issues": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
