@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "project_version",
+    "source_file_ids",
+    "current_rub",
+    "current_book",
+    "last_completed_chunk",
+    "next_task",
+    "critical_notes"
+  ],
+  "properties": {
+    "project_version": {
+      "type": "string"
+    },
+    "source_file_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "current_rub": {
+      "type": "string"
+    },
+    "current_book": {
+      "type": "string"
+    },
+    "last_completed_chunk": {
+      "type": "string"
+    },
+    "next_task": {
+      "type": "string"
+    },
+    "critical_notes": {
+      "type": "string"
+    }
+  }
+}
